@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+:root {
+  --atelier-obsidian: #0D0C0B;
+  --atelier-obsidian-soft: #121110;
+  --atelier-teal-light: #16424A;
+  --atelier-teal-mid: #0E2D33;
+  --atelier-teal-dark: #0A2126;
+  --atelier-cyan: #4EDCE6;
+  --atelier-peacock: #1CA7B8;
+  --atelier-brass-bright: #FCE4A6;
+  --atelier-brass-gold: #D9A441;
+  --atelier-brass-mid: #C9923B;
+  --atelier-brass-bronze: #5C3A16;
+  --atelier-copper-dark: #8F3D18;
+  --atelier-copper: #C8652B;
+  --atelier-amber: #F09446;
+  --atelier-ivory: #F3E7D2;
+  --atelier-parchment: #C7BBA6;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Deep Teal Enamel container framed with 315° Burnished Brass Bevel */
+.atelier-enamel {
+  background: linear-gradient(155deg, rgba(22, 66, 74, 0.96) 0%, rgba(14, 45, 51, 0.96) 52%, rgba(10, 33, 38, 0.98) 100%);
+  border: 1.5px solid #D9A441;
+  box-shadow:
+    inset 0 1px 0 rgba(252, 228, 166, 0.55),
+    inset 0 -1px 0 rgba(92, 58, 22, 0.75),
+    inset 0 0 0 2px rgba(10, 33, 38, 0.75),
+    0 10px 28px rgba(5, 13, 16, 0.58),
+    0 3px 10px rgba(6, 16, 19, 0.45);
+}
+
+/* Recessed Teal Jewel Well (inactive tool slot) */
+.atelier-well {
+  background: linear-gradient(180deg, rgba(8, 26, 30, 0.82) 0%, rgba(14, 45, 51, 0.72) 100%);
+  border: 1px solid rgba(217, 164, 65, 0.34);
+  box-shadow:
+    inset 0 2px 4px rgba(4, 12, 14, 0.65),
+    0 1px 0 rgba(252, 228, 166, 0.14);
+}
+
+/* Burnished Copper-Amber Active Tool Glow */
+.atelier-active-copper {
+  background: linear-gradient(180deg, #F09446 0%, #C8652B 52%, #8F3D18 100%);
+  border: 1.5px solid #F3CF7A;
+  box-shadow:
+    inset 0 1px 1px rgba(252, 228, 166, 0.7),
+    0 4px 14px rgba(200, 101, 43, 0.48),
+    0 0 0 1px rgba(92, 58, 22, 0.8);
+}
+
+/* Sculpted Brass Capsule (Hide tools / Zoom readout / Active Mode) */
+.atelier-sculpted-pill {
+  background: linear-gradient(180deg, #16424A 0%, #0E2D33 55%, #091E23 100%);
+  border: 1.5px solid #D9A441;
+  box-shadow:
+    inset 0 1px 0 rgba(252, 228, 166, 0.6),
+    inset 0 -1px 0 rgba(92, 58, 22, 0.85),
+    0 6px 18px rgba(5, 13, 16, 0.52);
+}
+
+/* Frosted Smoked-Glass Welcome Card */
+.atelier-frosted-card {
+  background:
+    radial-gradient(circle at 50% 22%, rgba(240, 148, 70, 0.18) 0%, rgba(78, 220, 230, 0.08) 48%, rgba(13, 12, 11, 0) 76%),
+    rgba(20, 18, 16, 0.68);
+  backdrop-filter: blur(20px) saturate(135%);
+  -webkit-backdrop-filter: blur(20px) saturate(135%);
+  border: 1px solid rgba(243, 207, 122, 0.42);
+  box-shadow:
+    inset 0 1px 0 rgba(252, 228, 166, 0.36),
+    inset 0 -1px 0 rgba(92, 58, 22, 0.4),
+    0 24px 64px rgba(0, 0, 0, 0.72),
+    0 8px 24px rgba(6, 16, 19, 0.5);
+}
+
+/* Sleek 9px rounded Frosted Teal Pill Button (Title screen) */
+.atelier-frosted-pill {
+  background: linear-gradient(180deg, rgba(22, 66, 74, 0.64) 0%, rgba(12, 34, 39, 0.74) 100%);
+  border: 1px solid rgba(217, 164, 65, 0.48);
+  box-shadow:
+    inset 0 1px 0 rgba(252, 228, 166, 0.28),
+    0 4px 14px rgba(0, 0, 0, 0.36);
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), border-color 140ms ease, background 140ms ease;
+}
+
+.atelier-frosted-pill:hover:not(:disabled) {
+  border-color: rgba(243, 207, 122, 0.85);
+  background: linear-gradient(180deg, rgba(28, 82, 92, 0.76) 0%, rgba(16, 46, 52, 0.84) 100%);
+}
+
+.atelier-frosted-pill:active:not(:disabled) {
+  transform: scale(0.975);
+}
+
+/* Custom sleek scrollbars inside dark enamel panels */
+.atelier-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.atelier-scroll::-webkit-scrollbar-track {
+  background: rgba(10, 33, 38, 0.5);
+  border-radius: 999px;
+}
+
+.atelier-scroll::-webkit-scrollbar-thumb {
+  background: rgba(217, 164, 65, 0.45);
+  border-radius: 999px;
+}
+
+.atelier-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(243, 207, 122, 0.7);
+}
+
+/* Custom brass range slider */
+input[type='range'].atelier-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(10, 33, 38, 0.9), rgba(28, 167, 184, 0.45));
+  border: 1px solid rgba(217, 164, 65, 0.4);
+  outline: none;
+}
+
+input[type='range'].atelier-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #FCE4A6, #D9A441 65%, #8C5E2A);
+  border: 1.5px solid #0A2126;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+}
